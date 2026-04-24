@@ -16,8 +16,6 @@ This project analyzes customer sentiment from 1,000 Amazon product reviews using
 
 **Business Insight:** The bimodal distribution (concentration at 5 stars and 1 star) reveals a polarizing product. Rather than a mediocre product with mostly 3-4 star ratings, this suggests the product works exceptionally well for certain customers but fails for others. This presents an opportunity: analyze the 1-star reviews to identify specific pain points, then either improve the product or better target customers who would benefit from its strengths.
 
-![Sentiment Distribution](sentiment_distribution.png)
-
 ## Technologies Used
 
 - **Hugging Face Transformers** - Pre-trained NLP models
